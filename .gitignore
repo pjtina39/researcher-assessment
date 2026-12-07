@@ -1,0 +1,12 @@
+# Installed packages: 60 MB or so, anyone can reinstall them from poetry.lock
+.venv/
+__pycache__/
+
+# macOS folder settings, not part of the project
+.DS_Store
+
+# Saved Python objects, not used by main.py
+*.pkl
+
+# The full news dataset, in case you put it back in data/ later
+*.jsonl
